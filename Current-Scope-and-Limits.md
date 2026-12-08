@@ -2,6 +2,13 @@
 
 # Current Scope and Limits
 
+## October 27, 2026 — source-verified update
+
+The older sections below are retained for context; read the current code-backed checkpoint: [Source-verified code status — October 27, 2026](Code-Status-2026-10-27).
+
+**The repository is Advanced Beta, not RC: assembly/CI code exists, but full image, boot, offline, recovery and Release Set closure is not established.**
+
+
 > **Authority and status:** This wiki is an explanatory navigation layer. The repository contracts, accepted ADRs, normative documents, and executable validators remain authoritative for kOA-Linux Operating System. Public initkoa.org pages explain the wider kOA ecosystem and the product capabilities provided by its independently documented subsystems.
 
 ## What is complete in this repository

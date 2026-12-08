@@ -2,6 +2,9 @@
 
 # kOA-Linux Operating System
 
+**Code snapshot status (October 27, 2026):** The repository is Advanced Beta, not RC: assembly/CI code exists, but full image, boot, offline, recovery and Release Set closure is not established. See [Source-verified code status — October 27, 2026](Code-Status-2026-10-27) for source evidence and limitations.
+
+
 > **Reading model:** The main path explains what the kOA ecosystem enables. The technical reference explains how kOA-Linux hosts, isolates, verifies, and operates those capabilities. Product-specific details remain in each subsystem's own documentation.
 
 > **kOA-Linux Operating System is the sovereign runtime for a wider knowledge-to-action ecosystem.**
@@ -161,3 +164,7 @@ The design therefore emphasizes:
 ## Status
 
 The ecosystem contains products and components at different maturity levels. This Wiki explains the intended architecture and currently documented capabilities; it does not claim that every module is production-complete or institutionally deployed at full scale.
+
+## Contrôle des intégrations (27 octobre 2026)
+
+Voir [[Integration-Verification-2026-10-27]] pour les versions et frontières des dépôts satellites, avec preuves et limites.
